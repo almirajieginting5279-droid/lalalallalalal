@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e49c3c3f-03d4-4a7f-8981-38ff458f1eb9" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000005858069174" />
+      <entry key="MS500" value="1.0820085763941312" />
+      <entry key="S2" value="1.8872116590029029" />
+      <entry key="S5" value="2.443166347473719" />
+      <entry key="S10" value="2.698586226634566" />
+      <entry key="S30" value="2.894533315696223" />
+      <entry key="S60" value="3.010131104659581" />
+      <entry key="M2" value="3.687000283533306" />
+      <entry key="M5" value="9.096000518692975" />
+      <entry key="M10" value="28.506044133029157" />
+      <entry key="M15" value="55.15967356384607" />
+      <entry key="M30" value="129.5685880347969" />
+      <entry key="H1" value="212.74290290163066" />
+      <entry key="H2" value="276.73837342011666" />
+      <entry key="H4" value="318.43886632704306" />
+      <entry key="D1" value="389.7600641739579" />
+      <entry key="W1" value="419.7352396357111" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="5.847232958757632E-184" />
+      <entry key="M5" value="9.540010967118282E-74" />
+      <entry key="M10" value="5.3227061237334E-37" />
+      <entry key="M15" value="9.46194824683734E-25" />
+      <entry key="M30" value="1.6838853641384796E-12" />
+      <entry key="H1" value="2.2472830052908327E-6" />
+      <entry key="H2" value="0.002596419087662868" />
+      <entry key="H4" value="0.08825602281672665" />
+      <entry key="D1" value="1.6668298210138361" />
+      <entry key="W1" value="2.7584163267458313" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.4829683664668454" />
+      <entry key="MS500" value="0.9313601742571889" />
+      <entry key="S2" value="1.8080001753757637" />
+      <entry key="S5" value="2.4001154379943683" />
+      <entry key="S10" value="2.6744420601481975" />
+      <entry key="S30" value="2.8857815654722527" />
+      <entry key="S60" value="3.003952848322365" />
+      <entry key="M2" value="3.6756906225534958" />
+      <entry key="M5" value="9.073016830520853" />
+      <entry key="M10" value="28.473568765199673" />
+      <entry key="M15" value="55.12416462611829" />
+      <entry key="M30" value="129.53558980039296" />
+      <entry key="H1" value="212.71905688192876" />
+      <entry key="H2" value="276.72639679777745" />
+      <entry key="H4" value="318.5189476522494" />
+      <entry key="D1" value="391.42513493852516" />
+      <entry key="W1" value="422.49337458204906" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NdCx7w417ThyJjHYG5MpOGwFCZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "JavaScript Debug.index.html.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.pink_lily_garden.executor": "Run",
+    "Python.test.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e49c3c3f-03d4-4a7f-8981-38ff458f1eb9" name="Changes" comment="" />
+      <created>1797567801317</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797567801317</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/main.py</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
